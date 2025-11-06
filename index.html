@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tarjeta Personal - Soranny Cuesta Murillo</title>
+  <!-- Tailwind -->
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body class="bg-gray-300 flex items-center justify-center min-h-screen p-4">
+
+  <div class="bg-red-50 shadow-2xl rounded-2xl flex flex-col md:flex-row items-center md:items-center md:space-x-8 p-8 w-full max-w-3xl transition-transform transform hover:scale-[1.02]">
+
+    <!-- Imagen - ahora centrada verticalmente -->
+    <div class="flex-shrink-0 flex items-center justify-center">
+      <img src="sora.jpg" alt="Foto de perfil"
+        class="w-48 h-48 md:w-56 md:h-56 object-cover rounded-full shadow-lg border-4 border-gray-300">
+    </div>
+
+    <!-- Información -->
+    <div class="text-center md:text-left mt-6 md:mt-0 space-y-4 flex-1">
+      <h1 class="text-3xl font-bold text-gray-800">Soranny Cuesta Murillo</h1>
+      
+      <!-- Redes Sociales con flexbox y colores -->
+      <div class="flex justify-center md:justify-start space-x-4 mb-4">
+        <!-- WhatsApp -->
+        <a href="https://wa.me/573177040993" target="_blank"
+          class="w-10 h-10 flex items-center justify-center rounded-full bg-green-500 text-white shadow-md transform transition duration-300 hover:scale-110 hover:bg-green-200"
+          title="WhatsApp">
+          <i class="fab fa-whatsapp"></i>
+        </a>
+
+        <!-- Instagram -->
+        <a href="https://www.instagram.com/soranny.cuesta/" target="_blank"
+          class="w-10 h-10 flex items-center justify-center rounded-full bg-gradient-to-r from-pink-500 to-yellow-500 text-white shadow-md transform transition duration-300 hover:scale-110 hover:bg-pink-200"
+          title="Instagram">
+          <i class="fab fa-instagram"></i>
+        </a>
+
+        <!-- Facebook -->
+        <a href="https://www.facebook.com/soranny.2025" target="_blank"
+          class="w-10 h-10 flex items-center justify-center rounded-full bg-blue-600 text-white shadow-md transform transition duration-300 hover:scale-110 hover:bg-blue-200"
+          title="Facebook">
+          <i class="fab fa-facebook-f"></i>
+        </a>
+
+        <!-- GitHub -->
+        <a href="https://github.com/sorannycuesta" target="_blank"
+          class="w-10 h-10 flex items-center justify-center rounded-full bg-gray-800 text-white shadow-md transform transition duration-300 hover:scale-110 hover:bg-gray-300"
+          title="GitHub">
+          <i class="fab fa-github"></i>
+        </a>
+      </div>
+
+      <p class="text-gray-600 leading-relaxed p-4 rounded-lg">
+        Soy una desarrolladora en formación apasionada por la tecnología, el diseño y la creatividad. Mi objetivo
+        es crear soluciones digitales que combinen funcionalidad y estética. Actualmente estoy fortaleciendo
+        mis conocimientos en tecnologías modernas para la web, y cada semana me reto con nuevos proyectos que
+        mejoran mis habilidades y construyen mi portafolio profesional.
+      </p>
+
+      <!-- Botones con colores y flexbox -->
+      <div class="flex flex-col sm:flex-row justify-center md:justify-start space-y-3 sm:space-y-0 sm:space-x-4 mt-6">
+        <!-- Botón Contáctame (WhatsApp) -->
+        <a href="https://wa.me/573177040993" target="_blank"
+          class="px-6 py-2 bg-green-600 text-white rounded-full shadow-md transition duration-300 hover:scale-105 hover:bg-green-700 text-center flex items-center justify-center">
+           Contáctame
+        </a>
+
+        <!-- Botón Sígueme (Instagram) -->
+        <a href="https://www.instagram.com/soranny.cuesta/" target="_blank"
+          class="px-6 py-2 bg-pink-500 text-white rounded-full shadow-md transition duration-300 hover:scale-105 hover:bg-pink-600 text-center flex items-center justify-center">
+          Sígueme
+        </a>
+      </div>
+    </div>
+  </div>
+
+</body>
+
+</html>
